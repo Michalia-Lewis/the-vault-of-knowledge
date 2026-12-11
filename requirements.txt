@@ -1,0 +1,16 @@
+# The Vault of Knowledge - Java project requirements
+
+# Required to compile and run
+Java Development Kit (JDK) 21 (recommended)
+
+# Optional development tools
+Eclipse IDE for Java Developers (or another Java IDE)
+
+# Required for compiling and running the included unit tests only
+JUnit 4.13.2 (recommended)
+Hamcrest Core 1.3 (JUnit dependency; included with Eclipse's JUnit 4 library)
+
+# No third-party libraries are required to play the game.
+# Entry point: app.Driver (src/app/Driver.java)
+# In Eclipse, add JUnit 4 to the build path because test files are in src/.
+# This file is a human-readable requirements list, not a pip install file.
