@@ -1,5 +1,13 @@
 # The Vault of Knowledge 🔐🧠
 
+![Java](https://img.shields.io/badge/Java-21-orange)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Tests](https://img.shields.io/badge/tests-45%20passed-brightgreen)
+![JUnit](https://img.shields.io/badge/JUnit-4-blue)
+![Architecture](https://img.shields.io/badge/architecture-MVC-purple)
+![Design Principles](https://img.shields.io/badge/design-SOLID-blue)
+![Design Pattern](https://img.shields.io/badge/pattern-Simple%20Factory-orange)
+
 A Jeopardy-inspired, console-based trivia game built in Java for my CS5004 Object-Oriented Design final project. Play solo or grab up to three friends, pick a category, and see who knows the most random stuff.
 
 The goal was to build a fully playable game while putting object-oriented design principles into practice — without making things more complicated than they need to be.
