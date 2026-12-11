@@ -148,14 +148,6 @@ Console gameplay was also manually tested for single-player and multiplayer func
 ![Unit Test Results](screenshots/unit_test_results.png)
 -->
 
-## Demo
-
-A short video demonstration was recorded for the final project.
-
-<!-- Replace this comment with your public video link when available:
-[Watch The Vault of Knowledge in action](YOUR_VIDEO_URL)
--->
-
 ## What's Next
 
 - [ ] Expand the question bank with more categories and questions
